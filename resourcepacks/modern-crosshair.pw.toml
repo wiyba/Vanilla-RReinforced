@@ -3,11 +3,11 @@ filename = "ModernCrosshair.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Yx8Hwrw5/versions/rQJfDItl/ModernCrosshair.zip"
+url = "https://cdn.modrinth.com/data/Yx8Hwrw5/versions/c89fqOkK/ModernCrosshair.zip"
 hash-format = "sha512"
-hash = "fd8e31886a9b03bffc9275d23a3e1124a5b606816585d7f6c61d74e57cfcef54291fa30b68a13d918c3a0acee686ba55dcb98bdc7bfa32c1db41098591077b5a"
+hash = "09ddc5926438c3ef4dc8c7546e57aa79649f7be6102a8b3b1cdd42c95dcf25a82d059c1244b5c21c596a211a57ff600b60391403041256ad168963edf1717469"
 
 [update]
 [update.modrinth]
 mod-id = "Yx8Hwrw5"
-version = "rQJfDItl"
+version = "c89fqOkK"

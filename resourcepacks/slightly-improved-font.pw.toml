@@ -1,13 +1,13 @@
 name = "Slightly Improved Font (32x)"
-filename = "Slightly-Improved-Font-1.1.5.zip"
+filename = "slightly-improved-font-1.1.6.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yopVn4E8/versions/voCszbPf/Slightly-Improved-Font-1.1.5.zip"
+url = "https://cdn.modrinth.com/data/yopVn4E8/versions/NmvtpbVW/slightly-improved-font-1.1.6.zip"
 hash-format = "sha512"
-hash = "f7d8bade8f1e924e06e062beda759fda2e390bcac4d7200b11938f87128f22dc931e929de5ddfc1f80be3ad5dbc00b18c7299f804aa1b3264423a4defc275308"
+hash = "090fda3ac0f499545619d6c060f55249e5318c16ae629c0c3ba3c27584320dc8d618fb295ba09b404b98781786b39aa59b28987300ac0e7945d8c9a07592319b"
 
 [update]
 [update.modrinth]
 mod-id = "yopVn4E8"
-version = "voCszbPf"
+version = "NmvtpbVW"

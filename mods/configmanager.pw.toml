@@ -1,14 +1,14 @@
 name = "Config Manager"
-filename = "ConfigManager-fabric-26.1_26.2-1.1.3.jar"
+filename = "ConfigManager-fabric-26.4-1.2.0.jar"
 side = "both"
 pin = true
 
 [download]
-url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/W4C08wBC/ConfigManager-fabric-26.1_26.2-1.1.3.jar"
+url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/LwfKbjZG/ConfigManager-fabric-26.4-1.2.0.jar"
 hash-format = "sha512"
-hash = "bfa70defff2530780f0f0aa0de1845dc256d9cab244123e4847a6b24db1f812c47585ed1ddc80b2de91671aada421027b72d44e8b748e2a70ae405af54d94de0"
+hash = "e92ce2884d7a2bc1acf943a665f940915dcddb71a893952bf84d2526bb3cba69be008f10b4db5e9ebc4824270683cd1a1f819336e8411b09f4bda6b5f55ab304"
 
 [update]
 [update.modrinth]
 mod-id = "jlNms3Jp"
-version = "W4C08wBC"
+version = "LwfKbjZG"

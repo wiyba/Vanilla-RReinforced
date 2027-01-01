@@ -1,13 +1,13 @@
 name = "Detail Armor Bar Reconstructed"
-filename = "DetailArmorBarReconstructed-5.3.2-26.2-fabric.jar"
+filename = "DetailArmorBarReconstructed-5.5.0-26.4.1-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Si9Uim4y/versions/lVIRNeQ4/DetailArmorBarReconstructed-5.3.2-26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/Si9Uim4y/versions/TTwBD8Jb/DetailArmorBarReconstructed-5.5.0-26.4.1-fabric.jar"
 hash-format = "sha512"
-hash = "1ac30c8483acb790f84723960d5bc855c187a626ca41bf427be201f621da49ffc3d6a2a00d46747e53513763975808e31eff788bd9f8a447a45bb689dacb800b"
+hash = "5152f404864cd8ff2fb09ad9a229dd885e6321f47940ef124c2184b20ffe908fc148c605d328567579fecb9717ecd197e6ec3ffd22fd7fe372e502151e98f8ca"
 
 [update]
 [update.modrinth]
 mod-id = "Si9Uim4y"
-version = "lVIRNeQ4"
+version = "TTwBD8Jb"

@@ -1,13 +1,13 @@
 name = "Scribble"
-filename = "scribble-2.1.0-beta1+mc26.2.jar"
+filename = "scribble-2.1.0+mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/yXAvIk0x/versions/lHq8aTGm/scribble-2.1.0-beta1%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/yXAvIk0x/versions/eIt5gp1A/scribble-2.1.0%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "7a0b2024412bceef7cafba775c10d0a9f563776b298065fcb08b6adbac6bdedb5734f74674b983a802c81453420c47e23ff087e9ff0366a917380f361b0e3e73"
+hash = "6b85c6b03c9accd7ec6f5a4cd8ed49734cb3b525b03b82af3d177bf419f78b3dc9a1b2a67981621a11f4accf48f8e8a170d849d167ff0d8381e2056c81b7f2f3"
 
 [update]
 [update.modrinth]
 mod-id = "yXAvIk0x"
-version = "lHq8aTGm"
+version = "eIt5gp1A"

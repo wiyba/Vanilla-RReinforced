@@ -1,13 +1,13 @@
 name = "Animatica Refabricated"
-filename = "animatica-0.6.3+26.2.jar"
+filename = "animatica-0.8.0+beta.1+26.4-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/xEyZuswh/versions/SjuTFuhz/animatica-0.6.3%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/xEyZuswh/versions/ghCOz606/animatica-0.8.0%2Bbeta.1%2B26.4-fabric.jar"
 hash-format = "sha512"
-hash = "318b29f83accee30547e027aa333fa6f31850ba959e662c635237290bbe8a04b0b47c99666f534cbcdb485d5d8bf9cb0dd189af4b9841ed89987c49cf3f6bb19"
+hash = "0c5673cfd50f50ab8e452b8b1f2d03552176684f30b5d806bacba39a5c60bbfda033049e405e0c647f74bf40578196d2b1baadd97356feb66f05ef9d03d387d0"
 
 [update]
 [update.modrinth]
 mod-id = "xEyZuswh"
-version = "SjuTFuhz"
+version = "ghCOz606"

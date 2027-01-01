@@ -1,13 +1,13 @@
 name = "Smooth Scrolling"
-filename = "smoothscroll-2.9.0.jar"
+filename = "smoothscroll-3.1.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/CllP7wW0/versions/UnyB1ePl/smoothscroll-2.9.0.jar"
+url = "https://cdn.modrinth.com/data/CllP7wW0/versions/HKSwOAjP/smoothscroll-3.1.4.jar"
 hash-format = "sha512"
-hash = "3e90b573b8dd4321aeaf6d2953a3b51bfc4119ff80f1ab2d5939bc6f5a564f6080eafe3663904976ee5f6a4376e83811512183f6e2e08d3e35bee462399a396a"
+hash = "65a9e5229cff5abdb008ea23a3fb08f7472976170069cbbc1205b16ae35337ee1e5783041f17344802ab4721017d374674ee105fa92149e7c1cbe783b19b4e8a"
 
 [update]
 [update.modrinth]
 mod-id = "CllP7wW0"
-version = "UnyB1ePl"
+version = "HKSwOAjP"

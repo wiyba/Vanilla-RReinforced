@@ -1,13 +1,13 @@
 name = "Sodium Shadowy Path Blocks (SSPB)"
-filename = "sodium-shadowy-path-blocks-fabric-7.0.0.jar"
+filename = "sodium-shadowy-path-blocks-fabric-8.1.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/EIa1eiMm/versions/ygm51jhU/sodium-shadowy-path-blocks-fabric-7.0.0.jar"
+url = "https://cdn.modrinth.com/data/EIa1eiMm/versions/q6lJCOev/sodium-shadowy-path-blocks-fabric-8.1.1.jar"
 hash-format = "sha512"
-hash = "8e8b87f5c50d0c183ff9aff5bbfc8334498b6f8da093de4adbf18773602f0c1de0d0bb71d1f5af35e7b811b3e788a55db525b67ea52ba0de6935f2e46f321a9e"
+hash = "4dbaf765a2fafce999f489f4fa3177e18aa1d2b9a318132eb93a8a198c53e7077ea4678e0d9f1622bcb94197849989f6dcfac9ea54287553815a282341ec1c33"
 
 [update]
 [update.modrinth]
 mod-id = "EIa1eiMm"
-version = "ygm51jhU"
+version = "q6lJCOev"

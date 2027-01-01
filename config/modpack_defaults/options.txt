@@ -1,6 +1,6 @@
 version:4903
-resourcePacks:["vanilla","continuity:glass_pane_culling_fix","continuity:default","file/SodiumTranslations.zip","file/Enchantment Outlines.zip","file/Icons v.1.13.4.zip","file/LowOnFire v26.2§8.zip","file/§7Better§bOres§93D §f- 26.2§0.zip","file/Slightly-Improved-Font-1.1.5.zip","file/Unique Dark - Lite - 1.20.2-26.x.zip","file/FreshAnimations_v1.10.5.zip","file/FA+All_Extensions-v1.9.2.zip","file/FA+Player-v1.1.zip","file/Better-Leaves-9.5.zip","file/visual_armor_trims_4.2.zip","file/Theone\u0027s Eating Animation Pack v1.0.zip","chesttracker:darkmode_texture","file/EvenBetterEnchants_v3_1.21.5+.zip","file/PvP-Crosshair1.zip","file/§cTricky §3Trials §F- Whimscape Panorama.zip"]
-incompatibleResourcePacks:["file/Slightly-Improved-Font-1.1.5.zip","file/§cTricky §3Trials §F- Whimscape Panorama.zip"]
+resourcePacks:["vanilla","continuity:glass_pane_culling_fix","continuity:default","file/SodiumTranslations.zip","file/Icons v.1.14.zip","file/LowOnFire v26.2§8.zip","file/§7Better§bOres§93D §f- 26.2§0.zip","file/slightly-improved-font-1.1.6.zip","file/Unique Dark - Lite - 1.20.2-26.x.zip","file/FreshAnimations_v1.11.3_26.1+.zip","file/FA+All_Extensions-v1.10.3.zip","file/FA+Player-v1.1.zip","file/Better-Leaves-9.6.zip","file/visual_armor_trims_4.3.zip","file/Theone\u0027s Eating Animation Pack v1.0.zip","chesttracker:darkmode_texture","file/EvenBetterEnchants_v3_1.21.5+.zip","file/PvP-Crosshair1.zip","file/§cTricky §3Trials §F- Whimscape Panorama.zip"]
+incompatibleResourcePacks:["file/§cTricky §3Trials §F- Whimscape Panorama.zip"]
 lang:en_us
 guiScale:3
 gamma:1.0

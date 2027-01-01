@@ -1,13 +1,16 @@
 name = "Vanilla RReinforced"
 author = "wiyba"
-version = "26.2-2.2.0"
+version = "26.4.1-1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "edf30df52a06198c9bc68a224ee4f105e96ab392f0d25635656c14537a390271"
+hash = "d250a0aaa42fc9723254ae8d9e272fb88729182d3b226659fc7cca214c4448dd"
 
 [versions]
-fabric = "0.19.3"
-minecraft = "26.2"
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

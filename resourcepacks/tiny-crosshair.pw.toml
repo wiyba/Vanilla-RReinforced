@@ -3,11 +3,11 @@ filename = "TinyCrosshair.zip"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/KzeRtC4n/versions/yQoqiUrW/TinyCrosshair.zip"
+url = "https://cdn.modrinth.com/data/KzeRtC4n/versions/njToikBM/TinyCrosshair.zip"
 hash-format = "sha512"
-hash = "41e2243a09507c5756277345cd6bb28d600fd68ea5f93acee7466ef6296b653c53f971146c2ea870df5a493be7696ff190215e22b3159112308d069df1e4aff0"
+hash = "455ef7d95b80b322e152d4bb404cf2709d6328f1213c815b0f8f896f1e4daafd61b4f79d6c03557d83708bf2f80c9d4fba32677b220bd108e6165c27da29787f"
 
 [update]
 [update.modrinth]
 mod-id = "KzeRtC4n"
-version = "yQoqiUrW"
+version = "njToikBM"

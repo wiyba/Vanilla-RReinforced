@@ -1,13 +1,13 @@
 name = "Do a Barrel Roll"
-filename = "do_a_barrel_roll-fabric-3.8.4+26.2.jar"
+filename = "do_a_barrel_roll-fabric-3.8.5+26.4.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6FtRfnLg/versions/ytqYgyYh/do_a_barrel_roll-fabric-3.8.4%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/6FtRfnLg/versions/IcyPWWdE/do_a_barrel_roll-fabric-3.8.5%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "e71673ba9ed4d014242c40010f8337c123659b5b3475c9eb2909ea6f55f2924efd318c73b9381ef6ea49365aec83ead0601270c9fe4884b4880de5cb553763c1"
+hash = "44f9b30d894b3614242708629cf6da42d3d34003b4a0d4c35333cda64c962fd6c07906ac12124bd9524244583cd3eeb4b891bd2dad10d137fdcb93121140d9d2"
 
 [update]
 [update.modrinth]
 mod-id = "6FtRfnLg"
-version = "ytqYgyYh"
+version = "IcyPWWdE"
